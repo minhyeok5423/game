@@ -1398,8 +1398,8 @@ function dlTap(){if(TY){finishType();return}G.sc++;line()}
 if(!document.getElementById('qdefs'))document.body.insertAdjacentHTML('afterbegin',`<svg id="qdefs" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true"><defs>
 <radialGradient id="qFace" cx=".42" cy=".36" r=".78"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#3a1408" stop-opacity=".34"/></radialGradient>
 <linearGradient id="qNeck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0e08" stop-opacity=".62"/><stop offset=".55" stop-color="#2a0e08" stop-opacity=".12"/><stop offset="1" stop-color="#2a0e08" stop-opacity=".25"/></linearGradient>
-<linearGradient id="qBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".46"/></linearGradient>
-<linearGradient id="qSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".28" stop-color="#000" stop-opacity="0"/><stop offset=".72" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></linearGradient>
+<linearGradient id="qBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.62" stop-color="#fff" stop-opacity="0"/><stop offset="0.82" stop-color="#000" stop-opacity="0.28"/><stop offset="1" stop-color="#000" stop-opacity="0.26"/></linearGradient>
+<linearGradient id="qSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="0.74" stop-color="#000" stop-opacity="0"/><stop offset="0.92" stop-color="#000" stop-opacity="0.24"/><stop offset="1" stop-color="#000" stop-opacity="0.22"/></linearGradient>
 <linearGradient id="qIrT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".7"/><stop offset=".62" stop-color="#000" stop-opacity="0"/></linearGradient>
 <radialGradient id="qIrB" cx=".5" cy=".88" r=".55"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
 <radialGradient id="qSph" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>
@@ -10932,6 +10932,36 @@ Object.keys(SPX).forEach(k=>{
 const V2=s=>s.replace('<svg viewBox="0 0 200 240"','<svg viewBox="0 -36.6 200 276.6" preserveAspectRatio="xMidYMax meet"');
 if(typeof CIL!=='undefined'){
  Object.keys(SP).forEach(k=>{if(k.indexOf('st_')===0)return;try{CIL[k]=AR2.build(k,SP[k])}catch(e){console.warn('art2',k,e)}});
+ /* 치엘브: 손그림풍 새 일러스트 */
+ CIL.chielb=`<svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+<path d="M58 62C34 92 48 128 30 156C48 152 54 142 58 134C58 150 52 162 46 172C70 164 76 140 78 120L130 118C134 142 146 156 166 160C150 146 154 128 150 114C156 122 162 126 170 126C150 104 160 70 138 48Z" fill="#39445a"/>
+<path d="M14 240C18 196 30 164 70 149L86 140H116L132 149C170 162 184 194 188 240Z" fill="#2c3547"/>
+<path d="M132 149C170 162 184 194 188 240H146C150 206 144 176 126 156Z" fill="#1d2433"/>
+<path d="M86 118C88 132 87 141 82 148C90 164 98 174 101 182C106 170 114 160 120 148C114 141 113 131 114 118Z" fill="#edc9ae"/>
+<path d="M87 124C94 140 108 142 114 128V121Z" fill="#c9967f"/>
+<path d="M82 142L101 184L90 202C78 184 66 164 62 150L76 134Z" fill="#46536b"/>
+<path d="M120 142L101 184L114 204C126 184 138 164 142 151L126 134Z" fill="#3a465d"/>
+<path d="M62 150C72 170 84 192 90 202M142 151C132 172 122 192 114 204M101 184C99 202 100 222 98 240" fill="none" stroke="#c8b37a" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M66 74C65 100 74 116 87 127Q95 135 101 135Q108 135 116 127C129 115 136 98 135 74C132 42 70 42 66 74Z" fill="#f4d5bc"/>
+<path d="M135 74C136 98 129 115 116 127Q109 133 103 135C118 120 126 104 126 80Z" fill="#dfae94"/>
+<path d="M66 80C58 76 59 96 69 99M135 80C143 76 142 96 132 99" fill="#edc4a8" stroke="#7a4f45" stroke-width="1"/>
+<path d="M73 87Q81 80 93 85L91 87Q89 96 82 96Q76 95 75 89Z M108 85Q120 80 128 87L126 89Q125 95 119 96Q112 96 110 87Z" fill="#fbf7f4" stroke="none"/>
+<path d="M78 84Q84 82 89 85Q89 95 83 95Q78 94 78 84Z M112 85Q117 82 123 84Q123 94 118 95Q112 95 112 85Z" fill="#3f78b5" stroke="none"/>
+<path d="M81 85Q86 84 86 88Q85 92 82 91Z M115 85Q120 84 120 88Q119 92 116 91Z" fill="#14213a" stroke="none"/>
+<path d="M79 85l4 1-2 3Z M113 86l4 1-2 3Z" fill="#fff" stroke="none"/>
+<path d="M71 87Q80 78 94 85Q82 82 75 89Z M107 85Q121 78 130 87L126 89Q119 82 107 85Z" fill="#1b1620" stroke="#1b1620" stroke-width="1"/>
+<path d="M72 76Q82 73 95 79Q83 77 72 76Z M106 79Q119 73 129 76Q118 77 106 79Z" fill="#2b3243" stroke="#2b3243" stroke-width="1.4"/>
+<path d="M102 96L99 107L103 108M92 118Q101 120 110 117" fill="none" stroke="#8a5148" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M62 96C50 54 70 22 104 24C100 18 108 12 116 12C112 18 114 22 120 27C140 34 154 62 140 104C138 92 136 84 132 76C132 86 130 92 126 96C126 80 122 70 116 60C114 74 108 82 100 90C104 76 102 68 100 60C92 74 84 80 74 84C78 76 80 70 80 64C72 72 68 82 68 100C66 98 64 98 62 96Z" fill="#5a6882"/>
+<path d="M120 27C140 34 154 62 140 104C138 80 134 54 108 36Z M116 60C122 70 126 80 126 96C118 84 114 74 116 60Z" fill="#414d66" stroke="none"/>
+<path d="M72 50Q84 36 100 35L92 44L108 38Q118 40 124 48Q104 44 90 52L94 45Q82 46 72 50Z" fill="#aab9d4" stroke="none"/>
+<path d="M30 52L37 49L82 188L72 192Z" fill="#dbe6f4" stroke="#1b2233" stroke-width="1.4"/>
+<path d="M30 52L77 190L72 192Z" fill="#8fa3c0" stroke="none"/>
+<path d="M58 195Q76 190 96 180L98 187Q80 198 62 202Z" fill="#c8a45c"/>
+<path d="M78 194L90 227L80 231L69 198Z" fill="#4a3030"/>
+<path d="M66 205Q76 196 88 202Q93 212 86 219Q74 224 68 217Z" fill="#edc9ae"/>
+<path d="M71 207Q80 204 89 207M72 213Q81 211 89 213" fill="none" stroke="#8a5148" stroke-width="1"/>
+</svg>`;
  const put=(id,svg)=>{const e=document.getElementById(id);if(e)e.innerHTML=V2(svg)};
  put('ph',AR2.build('st_hal',SP.st_hal));put('ps',AR2.build('st_sei',SP.st_sei));put('px',AR2.build('st_scr',SP.st_scr));put('pm',AR2.build('st_mar',SP.st_mar));
  put('pl',CIL.rian);put('pt',CIL.chielb);put('pn',CIL.neri);put('pr',CIL.raba);
@@ -15311,7 +15341,7 @@ console.info('[story-continuity] 장별 연결 대사 보강 완료');
  roster.forEach(([id,n,ic,col,spd,atk,hp,gr,role])=>{
   if(C[id])return;
   C[id]={n,ic,col,spd,atk,hp,ds:lore[id]};GR[id]=gr;ALL.push(id);GPOOL.push(id);NC[id]=1;
-  G.lv[id]=G.lv[id]||1;G.xp[id]=G.xp[id]||0;G.aw[id]=G.aw[id]||0;G.sk[id]=G.sk[id]||0;G.j[id]=1;
+  G.lv[id]=G.lv[id]||1;G.xp[id]=G.xp[id]||0;G.aw[id]=G.aw[id]||0;G.sk[id]=G.sk[id]||0;
   ELX.C[id]=id==='irma'||id==='naru'?'yin':id==='haeon'?'moon':id==='ebe'?'fire':'neutral';
   const names=descriptions[id];DM[id]={b:95,s:id==='tarin'?115:0,u:id==='irma'?170:0};
   SK[id]={b:{n:names[0],c:'n',cd:0},s:{n:names[1],c:'e',cd:id==='irma'?3:2},u:{n:names[2],c:'u',cd:4}};
@@ -15319,6 +15349,8 @@ console.info('[story-continuity] 장별 연결 대사 보강 완료');
   const art=ciS(col,'#ead0bd','#26303d',col,'<path d="M48 146Q100 112 152 146L166 236H34Z" fill="'+col+'" stroke="#e7d6b2" stroke-width="3"/><path d="M60 80Q60 38 100 38T140 80L134 112Q100 136 66 112Z" fill="#382d35" stroke="'+col+'" stroke-width="3"/>','<path d="M58 74Q60 24 100 30Q142 24 144 76L132 65Q100 52 68 68Z" fill="#d7c6b8" stroke="'+col+'" stroke-width="3"/><path d="M72 86H88M112 86H128" stroke="#f4d48b" stroke-width="4"/>','<path d="M160 70V222M150 88H170" stroke="'+col+'" stroke-width="5"/>','<path d="M90 106Q100 112 110 106" stroke="#8b5260" stroke-width="2" fill="none"/>');
   CIL[id]=art;GR[id]=gr;
  });
+ /* 자동 지급됐던 신규 영웅 1회 회수 → 뽑기로 획득 */
+ if(!G.fixRoster){roster.forEach(([id])=>{delete G.j[id];if(G.ord)delete G.ord[id]});G.party=G.party.filter(i=>G.j[i]);if(!G.party.length)G.party=['chielb'];G.fixRoster=1;}
  const enemies=()=>S.U.filter(x=>x.side==='b'&&x.alive),friends=()=>S.U.filter(x=>x.side==='a'&&x.alive),get=id=>S.U.find(x=>x.id===id&&x.alive);
  const hit=(u,e,p,ig=0)=>{if(!e||!e.alive)return 0;const d=deal(u,e,p,ig);pop(e.id,'-'+d);return d};
  const deal0=deal;deal=function(u,e,p,ig){let mult=1;if(u&&u.id==='tarin'&&e&&e.side==='b'&&u._huntTarget===e.id)mult+=Math.min(.5,(u._hunt||0)*.1);if(u&&u.id==='ebe'&&u._lastStand)mult*=1.25;return deal0.call(this,u,e,p*mult,ig)};
@@ -15372,7 +15404,8 @@ console.info('[story-continuity] 장별 연결 대사 보강 완료');
  }
  console.info('[new-mechanic-roster] 10 characters registered');
 }catch(e){console.error('new-mechanic-roster',e)}})();
-</script><script id="new-mechanic-portraits-v2">
+</script>
+<script id="cel2d-style">document.head.insertAdjacentHTML('beforeend','<style>svg:is([viewBox="0 0 200 240"],[viewBox="0 -36.6 200 276.6"]) :is(path,ellipse,circle,polygon,rect)[fill^="#"]:not([stroke],[opacity],[fill-opacity]){stroke:#3a2530;stroke-opacity:.4;stroke-width:.7px;stroke-linejoin:round;stroke-linecap:round}svg:is([viewBox="0 0 200 240"],[viewBox="0 -36.6 200 276.6"]){filter:saturate(1.1) drop-shadow(0 0 .6px #1b1218)}</style>')</script><script id="new-mechanic-portraits-v2">
 /* 10명의 신규 영웅에게 역할별 실루엣과 시그니처 소품을 준다. */
 (()=>{try{
  const art={
